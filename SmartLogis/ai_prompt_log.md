@@ -1,0 +1,1 @@
+Hãy đóng vai một chuyên gia Clean Code, đánh giá xem cách tôi dùng phương thức addDonHang(DonHang dh) đã đúng bản chất của quan hệ Aggregation và Dependency Injection trong UML chưa?
